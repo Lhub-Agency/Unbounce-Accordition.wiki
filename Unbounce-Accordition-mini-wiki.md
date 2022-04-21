@@ -1,4 +1,4 @@
-# Welcome to the Unbounce-Accordition wiki!
+# Welcome to the Unbounce Accordition wiki!
 
 Here you will find more information regarding the tags avaiable in the 'Accordition style.html' file. We will explore the Tags and the Properties of each tag.
 
