@@ -14,19 +14,19 @@ The box containing the text of the accorditions (known as the _answer_).
 The links that you can find in the answer.
 
 `.ui-state-active,`<br>
-.ui-widget-content .ui-state-active,`<br>
-.ui-widget-header .ui-state-active,`<br>
-a.ui-button:active,`<br>
-.ui-button:active,`<br>
-.ui-button.ui-state-active:hover`<br>
+`.ui-widget-content .ui-state-active,`<br>
+`.ui-widget-header .ui-state-active,`<br>
+`a.ui-button:active,`<br>
+`.ui-button:active,`<br>
+`.ui-button.ui-state-active:hover`<br>
 Active box containing the question.
 
 `.ui-state-default,`<br>
-.ui-widget-content .ui-state-default,`<br>
-.ui-widget-header .ui-state-default,`<br>
-.ui-button,`<br>
-html .ui-button.ui-state-disabled:hover,`<br>
-html .ui-button.ui-state-disabled:active`<br>
+`.ui-widget-content .ui-state-default,`<br>
+`.ui-widget-header .ui-state-default,`<br>
+`.ui-button,`<br>
+`html .ui-button.ui-state-disabled:hover,`<br>
+`html .ui-button.ui-state-disabled:active`<br>
 Inactive box containing the question.
 
 ## Properties
